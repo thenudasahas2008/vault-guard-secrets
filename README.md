@@ -1,4 +1,4 @@
-# VaultGuard — Pre-commit Cryptographic Secret & API Key Leak Prevention Engine
+# VaultGuard - Pre-commit Cryptographic Secret & API Key Leak Prevention Engine
 
 [![Security: Secret Scanner](https://img.shields.io/badge/Security-Secret%20Scanner-red.svg)](#)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](#)

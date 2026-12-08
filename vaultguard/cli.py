@@ -6,7 +6,7 @@ from vaultguard.core.git_hook import GitHookInstaller
 
 def main():
     parser = argparse.ArgumentParser(
-        description="VaultGuard — Pre-commit Cryptographic Secret & API Key Leak Scanner"
+        description="VaultGuard - Pre-commit Cryptographic Secret & API Key Leak Scanner"
     )
     parser.add_argument("path", nargs="?", default=".", help="Directory or file path to scan")
     parser.add_argument("--install-hook", action="store_true", help="Install pre-commit hook in local .git repo")
